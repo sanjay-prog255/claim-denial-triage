@@ -1,0 +1,12 @@
+# Python version: 3.12.16
+langgraph
+langchain-groq
+rank-bm25
+fastapi
+uvicorn
+pydantic
+pandas
+python-dotenv
+pytest
+scikit-learn
+
