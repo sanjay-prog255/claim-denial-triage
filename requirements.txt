@@ -1,12 +1,26 @@
 # Python version: 3.12.16
-langgraph
-langchain-groq
-rank-bm25
-fastapi
-uvicorn
-pydantic
-pandas
-python-dotenv
-pytest
-scikit-learn
 
+# AI orchestration and LLM integration
+langgraph==1.2.25
+langchain-groq==1.2.1
+
+# Knowledge retrieval
+rank-bm25==0.2.2
+
+# API and data validation
+fastapi==0.165.0
+uvicorn==0.55.0
+pydantic==2.14.4
+
+# Data processing
+pandas==3.1.2
+
+# Environment configuration
+python-dotenv==1.2.4
+
+# Evaluation
+scikit-learn==1.9.1
+
+# Automated testing
+pytest==9.2.0
+httpx==0.29.0
