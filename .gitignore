@@ -1,0 +1,20 @@
+# Supplied assignment files
+resources/
+
+# API keys and secrets
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# VS Code settings
+.vscode/
+*.code-workspace
+
+# Virtual environment
+.venv/
+
+# Logs
+*.log
